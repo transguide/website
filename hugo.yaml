@@ -1,0 +1,61 @@
+baseURL: https://example.org/
+locale: da-dk
+title: Trans Guide DK
+theme: ["PaperMod"]
+
+mainsections: ["papermod"]
+
+defaultContentLanguage: da
+defaultContentLanguageInSubdir: false   # Danish at /, English at /en/
+
+languages:
+
+  da:
+    language.en.label: "Danish"
+    weight: 1
+    taxonomies:
+      category: categories
+      tag: tags
+      series: series
+    menu:
+      main:
+        - name: Om
+          url: om
+          weight: 1
+        - name: Guides
+          url: guides
+          weight: 2
+        - name: Blog
+          url: posts
+          weight: 3
+
+    params:
+      homeInfoParams:
+        Title: Trans Guide DK
+        Content: Det bliver sværere og sværere at være transperson i Danmark. Vi sidder fast på ventelister i årevis og bliver afvist af CKI uden fornuftig grund. De holder behandling fra os, og der er ingen tegn på, at det bliver bedre foreløbigt. Derfor er det afgørende, at vi finder vores egne måder at få den kønsbekræftende behandling, vi har brug for. Jeg har lavet denne guide, fordi transpersoner fortjener autonomi og adgang til retfærdig og sikker behandling, uanset hvad CKI mener.
+
+  en:
+    language.en.label: "English"
+    weight: 2
+    taxonomies:
+      category: ENcategories
+      tag: ENtags
+      series: ENseries
+    menu:
+      main:
+        - name: About
+          url: om
+          weight: 5
+        - name: Guides
+          url: guides
+          weight: 6
+        - name: Blog
+          url: posts
+          weight: 7
+    
+    params:
+      homeInfoParams:
+        Title: Trans Guide DK
+        Content: It’s getting harder and harder to be a transgender person in Denmark. We’re stuck on waiting lists for years and are rejected by CKI without any reasonable justification. They’re withholding treatment from us, and there’s no sign that things will get better anytime soon. That’s why it’s crucial that we find our own ways to get the gender-affirming treatment we need. I’ve created this guide because transgender people deserve autonomy and access to fair and safe treatment, regardless of what CKI thinks.
+
+env: production

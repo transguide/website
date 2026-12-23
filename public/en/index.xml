@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Trans Guide DK</title>
+    <link>http://localhost:1313/en/</link>
+    <description>Recent content on Trans Guide DK</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 14 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Updated domain</title>
+      <link>http://localhost:1313/en/posts/opdateret-dom%C3%A6ne/</link>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/posts/opdateret-dom%C3%A6ne/</guid>
+      <description>Trans Guide recently got a new domain.</description>
+    </item>
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/en/om/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/om/</guid>
+      <description>Om Trans Guide DK</description>
+    </item>
+    <item>
+      <title>Guides</title>
+      <link>http://localhost:1313/en/guides/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/guides/</guid>
+      <description>Guides</description>
+    </item>
+  </channel>
+</rss>

@@ -37,7 +37,7 @@ languages:
       description: "Trans Guide DK er en side med information om hvordan man får kønsbekræftende hormonbehandling i Danmark."
       images: ["images/cover.png"]
       cover:
-        hidden: false # hide everywhere but not in structured data
+        image: "images/cover.png"
 
   en:
     language.en.label: "English"

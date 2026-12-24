@@ -35,6 +35,7 @@ languages:
         Title: Trans Guide DK
         Content: Det bliver sværere og sværere at være transperson i Danmark. Vi sidder fast på ventelister i årevis og bliver afvist af CKI uden fornuftig grund. De holder behandling fra os, og der er ingen tegn på, at det bliver bedre foreløbigt. Derfor er det afgørende, at vi finder vores egne måder at få den kønsbekræftende behandling, vi har brug for. Jeg har lavet denne guide, fordi transpersoner fortjener autonomi og adgang til retfærdig og sikker behandling, uanset hvad CKI mener.
       description: "Trans Guide DK er en side med information om hvordan man får kønsbekræftende hormonbehandling i Danmark."
+      images: ["images/cover.png"]
 
   en:
     language.en.label: "English"
@@ -61,5 +62,6 @@ languages:
         Title: Trans Guide DK
         Content: It’s getting harder and harder to be a transgender person in Denmark. We’re stuck on waiting lists for years and are rejected by CKI without any reasonable justification. They’re withholding treatment from us, and there’s no sign that things will get better anytime soon. That’s why it’s crucial that we find our own ways to get the gender-affirming treatment we need. I’ve created this guide because transgender people deserve autonomy and access to fair and safe treatment, regardless of what CKI thinks.
       description: "Trans Guide DK is a site with information on how to access gender-affirming hormone therapy in Denmark."
+      images: ["images/cover.png"]
 
 env: production

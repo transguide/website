@@ -53,7 +53,67 @@
                 href="http://localhost:1313/en/posts/"
                 />
   </url><url>
+    <loc>http://localhost:1313/behandlingsmuligheder/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="da-dk"
+                href="http://localhost:1313/behandlingsmuligheder/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/behandlingsmuligheder/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/blodpr%C3%B8ver/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="da-dk"
+                href="http://localhost:1313/blodpr%C3%B8ver/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/blodpr%C3%B8ver/"
+                />
+  </url><url>
     <loc>http://localhost:1313/categories/</loc>
+  </url><url>
+    <loc>http://localhost:1313/diykilder/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="da-dk"
+                href="http://localhost:1313/diykilder/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/diykilder/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/faq/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="da-dk"
+                href="http://localhost:1313/faq/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/faq/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/formerafhrt/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="da-dk"
+                href="http://localhost:1313/formerafhrt/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/formerafhrt/"
+                />
   </url><url>
     <loc>http://localhost:1313/guides/</loc>
     <xhtml:link
@@ -67,6 +127,30 @@
                 href="http://localhost:1313/en/guides/"
                 />
   </url><url>
+    <loc>http://localhost:1313/homebrewing/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="da-dk"
+                href="http://localhost:1313/homebrewing/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/homebrewing/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/juridisk_k%C3%B8n_og_navneskift/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="da-dk"
+                href="http://localhost:1313/juridisk_k%C3%B8n_og_navneskift/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/juridisk_k%C3%B8n_og_navneskift/"
+                />
+  </url><url>
     <loc>http://localhost:1313/om/</loc>
     <xhtml:link
                 rel="alternate"
@@ -77,6 +161,18 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/en/om/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/ressourcer/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="da-dk"
+                href="http://localhost:1313/ressourcer/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/ressourcer/"
                 />
   </url><url>
     <loc>http://localhost:1313/series/</loc>

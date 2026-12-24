@@ -4,14 +4,16 @@
         {{- if site.Copyright }}
         <span>{{ site.Copyright | markdownify }}</span>
         {{- else }}
-        <span>&copy; {{ now.Year }} <a href="{{ "" | absLangURL }}">{{ site.Title }}</a></span>
+        <span>&copy; {{ now.Year }} {{ site.Title }}</span>
         {{- end }}
-        {{- print ""}}
+        {{- print " · "}}
+        <a href="https://github.com/transguide/website">Github</a>
+        
     {{- end }}
 
     {{- with site.Params.footer.text }}
         {{ . | markdownify }}
-        {{- print " · "}}
+        
     {{- end }}
 
     {{/*

@@ -23,11 +23,67 @@
       <description>Om Trans Guide DK</description>
     </item>
     <item>
+      <title>Blood tests</title>
+      <link>http://localhost:1313/en/blodpr%C3%B8ver/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/blodpr%C3%B8ver/</guid>
+      <description>How and where to get blood tests in Denmark.</description>
+    </item>
+    <item>
+      <title>DIY sources</title>
+      <link>http://localhost:1313/en/diykilder/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/diykilder/</guid>
+      <description>Where and how to get DIY HRT in Denmark.</description>
+    </item>
+    <item>
+      <title>FAQ</title>
+      <link>http://localhost:1313/en/faq/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/faq/</guid>
+      <description>Frequently asked questions.</description>
+    </item>
+    <item>
+      <title>Forms of HRT</title>
+      <link>http://localhost:1313/en/formerafhrt/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/formerafhrt/</guid>
+      <description>Information on the different forms of HRT.</description>
+    </item>
+    <item>
       <title>Guides</title>
       <link>http://localhost:1313/en/guides/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/en/guides/</guid>
       <description>Guides</description>
+    </item>
+    <item>
+      <title>Homebrewing</title>
+      <link>http://localhost:1313/en/homebrewing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/homebrewing/</guid>
+      <description>How to make your own HRT.</description>
+    </item>
+    <item>
+      <title>Legal gender and name change</title>
+      <link>http://localhost:1313/en/juridisk_k%C3%B8n_og_navneskift/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/juridisk_k%C3%B8n_og_navneskift/</guid>
+      <description>How to change your legal gender and name in Denmark.</description>
+    </item>
+    <item>
+      <title>Resources</title>
+      <link>http://localhost:1313/en/ressourcer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/ressourcer/</guid>
+      <description>Resources for being trans in Denmark.</description>
+    </item>
+    <item>
+      <title>Treatment Options</title>
+      <link>http://localhost:1313/en/behandlingsmuligheder/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/behandlingsmuligheder/</guid>
+      <description>Options for gender affirming care in Denmark.</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 ---
-title: "Juridisk køn og navneskift"
+title: "Legal gender and name change"
 url: "/en/juridisk_køn_og_navneskift/"
 summary: How to change your legal gender and name in Denmark.
 ---

@@ -1,4 +1,8 @@
-# Forms of HRT
+---
+title: "Forms of HRT"
+url: "/en/formerafhrt/"
+summary: Information on the different forms of HRT.
+---
 
 ## Estradiol
 

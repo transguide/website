@@ -1,4 +1,8 @@
-# Blood tests
+---
+title: "Blood tests"
+url: "/en/blodprøver/"
+summary: How and where to get blood tests in Denmark.
+---
 
 If you want hormone therapy, blood tests are always very important. We usually take blood tests before starting hormone therapy and again three months after starting. After that, we also monitor levels every 6–12 months, or whenever there are changes to the dosage. Typically, before starting hormone therapy, the following blood tests must be performed:
 

@@ -1,4 +1,8 @@
-# FAQ
+---
+title: "FAQ"
+url: "/en/faq/"
+summary: Frequently asked questions.
+---
 
 **Is DIY hormone therapy safe?**
 

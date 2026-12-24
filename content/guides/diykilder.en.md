@@ -1,4 +1,8 @@
-# DIY Sources
+---
+title: "DIY sources"
+url: "/en/diykilder/"
+summary: Where and how to get DIY HRT in Denmark.
+---
 
 Purchasing DIY hormone therapy can feel overwhelming, as there are many different sellers, all of whom frequently face stock shortages. Below are the two primary sites that track which sellers currently have hormones in stock. I recommend keeping an eye on these sites to find sellers with available inventory.
 

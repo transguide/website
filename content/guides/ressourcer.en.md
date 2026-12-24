@@ -1,4 +1,8 @@
-# Resources
+---
+title: "Resources"
+url: "/en/ressourcer/"
+summary: Resources for being trans in Denmark.
+---
 
 There are many different websites and forums with information about DIY hormone therapy. One of the largest resources is [r/TransDIY](https://www.reddit.com/r/TransDIY/). Their [wiki](https://www.reddit.com/r/transDIY/wiki/index/) and [FAQ](https://www.reddits://www.reddit.com/r/r/transDIY/wiki/index/) have really great information about DIY hormone therapy and are a great place to start. If reddit says you need to verify your identity to see it, I would recommend using a VPN or using a reddit frontend like [Redlib](https://http.com/redlib-ordlib-instances/blob/main/instances.md).
 

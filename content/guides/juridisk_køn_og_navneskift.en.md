@@ -1,4 +1,8 @@
-# Legal gender and name change
+---
+title: "Juridisk køn og navneskift"
+url: "/en/juridisk_køn_og_navneskift/"
+summary: How to change your legal gender and name in Denmark.
+---
 
 Changing your name and your legal gender can be a complicated process. This guide aims to make it more manageable.
 

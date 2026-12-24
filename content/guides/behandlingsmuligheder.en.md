@@ -1,4 +1,8 @@
-# Treatment Options
+---
+title: "Treatment Options"
+url: "/en/behandlingsmuligheder/"
+summary: Options for gender affirming care in Denmark.
+---
 
 As trans people in Denmark, we don't have as many options as in some other countries, but we still have different options for getting hormone therapy. The different options vary in price, availability, and ease of use. Here we will go through them and discuss their pros and cons.
 

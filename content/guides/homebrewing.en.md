@@ -1,5 +1,8 @@
-# Homebrewing
-
+---
+title: "Homebrewing"
+url: "/en/homebrewing/"
+summary: How to make your own HRT.
+---
 
 "Homebrewing," or making one's own HRT at home, may seem like a scary thing, but it can actually be a lot easier than most people would think, and it's an extremely important thing for our independence as trans people. 
 

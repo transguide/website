@@ -4,6 +4,11 @@
     <title>Series on Trans Guide DK</title>
     <link>http://localhost:1313/series/</link>
     <description>Recent content in Series on Trans Guide DK</description>
+    <image>
+      <title>Trans Guide DK</title>
+      <url>http://localhost:1313/images/cover.png</url>
+      <link>http://localhost:1313/images/cover.png</link>
+    </image>
     <generator>Hugo</generator>
     <language>da-dk</language>
     <atom:link href="http://localhost:1313/series/index.xml" rel="self" type="application/rss+xml" />

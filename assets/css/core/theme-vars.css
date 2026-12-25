@@ -21,7 +21,7 @@
 
 :root[data-theme="dark"] {
     --theme: rgb(15, 15, 15);
-    --entry: rgb(46, 46, 51);
+    --entry: rgb(20, 20, 20);
     --primary: rgb(218, 218, 219);
     --secondary: rgb(155, 156, 157);
     --tertiary: rgb(65, 66, 68);

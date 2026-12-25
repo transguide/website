@@ -4,16 +4,17 @@
 <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Archive | Trans Guide DK</title>
-<meta name="description" content="archives">
+<title>Posts | Trans Guide DK</title>
+<meta name="description" content="Posts - Trans Guide DK">
 <meta name="author" content="">
 <link rel="canonical" href="http://localhost:1313/posts/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.c26f25eb9af7d5a3f16215755617b7d65796816010f4d76ed037427090315158.css" integrity="sha256-wm8l65r31aPxYhV1Vhe31leWgWAQ9Ndu0DdCcJAxUVg=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.04774a74027b304fdd34f92a0d7b81f4667721d3e57f40581d082ab8b73e284b.css" integrity="sha256-BHdKdAJ7ME/dNPkqDXuB9GZ3IdPlf0BYHQgquLc&#43;KEs=" rel="preload stylesheet" as="style">
 <link rel="icon" href="http://localhost:1313/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
 <link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
 <meta name="theme-color" content="#2e2e33">
+<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/posts/index.xml" title="rss">
 <link rel="alternate" hreflang="da" href="http://localhost:1313/posts/">
 <link rel="alternate" hreflang="en" href="http://localhost:1313/en/posts/">
 <noscript>
@@ -116,13 +117,28 @@
         </ul>
     </nav>
 </header>
-<main class="main">
-
+<main class="main"> 
 <header class="page-header">
   <h1>
-    Archive
+    Posts
   </h1>
 </header>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Opdateret domæne
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Trans Guide har for nylig opdateret domæne fra dktransguide.org til transguide.dk. Det blev gjort for forhåbentlig at gøre siden lettere at finde for danskere.
+Hvis du går ind på dktransguide.org vil den omdirigere til transguide.dk, men dette vil ikke fortsætte for evigt da jeg ikke kan betale for to domæner. Det gamle domæne vil stadig omdirigere til det nye domæne i et stykke tid, så alle forhåbentlig bliver opmærksomme på ændringen.
+</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-11-14T00:00:00+00:00'>14. november 2026</span></footer>
+  <a class="entry-link" aria-label="post link to Opdateret domæne" href="http://localhost:1313/posts/opdateret-dom%C3%A6ne/"></a>
+</article>
     </main>
     
 <footer class="footer">
@@ -191,39 +207,6 @@
 </script>
 <script>
     var toplink = document.getElementById("top-link");
-    var scrollTicking = false;
-    
-    window.addEventListener("scroll", function () {
-        if (scrollTicking) {
-            return;
-        }
-        scrollTicking = true;
-        requestAnimationFrame(function () {
-            const scrollThreshold = window.innerHeight;
-            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
-            toplink.classList.toggle("hidden", !shown);
-            scrollTicking = false;
-        });
-    }, { passive: true });
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        const html = document.querySelector("html");
-        if (html.dataset.theme === "dark") {
-            html.dataset.theme = 'light';
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            html.dataset.theme = 'dark';
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-</body>
-
-</html>
-ementById("top-link");
     var scrollTicking = false;
     
     window.addEventListener("scroll", function () {
